@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Facilitator Kit: Privacy, Disclosure and Ethics | Swift AI Academy</title>
+<meta name="description" content="Run sheet, learner answers, wrong-answer steps and evidence list for the 5-hour Privacy, Disclosure and Ethics section.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Icon set -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M8.2 3h7.6L21 8.2v7.6L15.8 21H8.2L3 15.8V8.2z"/><path d="M12 8v5M12 16.5v.01"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M10 21v-6h4v6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14a5.5 5.5 0 0 1 5 5.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14M14 4l4 4-4 4"/><path d="M20 16H6M10 12l-4 4 4 4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+    <symbol id="i-ask" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h.01"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-mask" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6 0 9.5 7 9.5 7a17 17 0 0 1-3 3.8M6.5 6.6A16 16 0 0 0 2.5 12S6 19 12 19a9.6 9.6 0 0 0 4.5-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 13v2M15 13v2"/><circle cx="12" cy="3.5" r="1"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01M3 3l18 18"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1zM10 12h4"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V6a1.5 1.5 0 0 1 3 0v5V4.5a1.5 1.5 0 0 1 3 0V11V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7c-3 0-4.5-1.5-6-4l-2-3.5a1.5 1.5 0 0 1 2.5-1.5z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <span class="brand">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 10L12 30h24z" stroke="#8FA0FF" stroke-width="3" fill="none"/><circle cx="24" cy="10" r="6" fill="#F3AB31"/><circle cx="12" cy="32" r="6" fill="#5B76FF"/><circle cx="36" cy="32" r="6" fill="#5B76FF"/></svg>
+    SWIFT AI ACADEMY</span>
+  <span class="topr">
+    <button type="button" class="hbtn" data-goto="3"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Prep <b id="prepChip">0/12</b></span></button>
+    <button type="button" class="hbtn" data-goto="2" aria-label="Contents"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg><span class="wide">Contents</span></button>
+  </span>
+</header>
+<div class="bar" aria-hidden="true"><i id="fill"></i></div>
+
+<main id="deck">
+
+<!-- 1 ============ COVER ============ -->
+<section class="slide cover" data-title="Start">
+  <div class="brandrow">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 10L12 30h24z" stroke="#8FA0FF" stroke-width="2.5" fill="none"/><circle cx="24" cy="10" r="5.5" fill="#F3AB31"/><circle cx="12" cy="31" r="5.5" fill="#5B76FF"/><circle cx="36" cy="31" r="5.5" fill="#5B76FF"/></svg>
+    <span>SWIFT AI ACADEMY</span>
+  </div>
+
+  <div class="flow" role="img" aria-label="The section in five steps: Stop, Mask, Test, Disclose, Commit.">
+    <div class="fstep c-red"><span class="ri"><svg class="ic"><use href="#i-stop"/></svg></span><b>Stop</b></div>
+    <svg class="farr ic"><use href="#i-arrow"/></svg>
+    <div class="fstep c-violet"><span class="ri"><svg class="ic"><use href="#i-mask"/></svg></span><b>Mask</b></div>
+    <svg class="farr ic"><use href="#i-arrow"/></svg>
+    <div class="fstep c-blue"><span class="ri"><svg class="ic"><use href="#i-search"/></svg></span><b>Test</b></div>
+    <svg class="farr ic"><use href="#i-arrow"/></svg>
+    <div class="fstep c-amber"><span class="ri"><svg class="ic"><use href="#i-chat"/></svg></span><b>Disclose</b></div>
+    <svg class="farr ic"><use href="#i-arrow"/></svg>
+    <div class="fstep c-green"><span class="ri"><svg class="ic"><use href="#i-hand"/></svg></span><b>Commit</b></div>
+  </div>
+
+  <p class="kick">Section 3.3 · Facilitator Kit</p>
+  <h1 tabindex="-1">Facilitator Kit: Privacy, Disclosure and Ethics</h1>
+  <p class="lead">Everything you need to run this 5-hour section. Learners learn what must never go into an AI tool, how to mask a document so the data cannot be recovered, how to say honestly where AI helped, and how to stand by their own privacy and disclosure commitments.</p>
+  <div class="facts">
+    <span class="c-blue"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>5 hours with breaks</span>
+    <span class="c-violet"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>ITI and first-year college groups</span>
+    <span class="c-green"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Made-up practice data only</span>
+  </div>
+  <button type="button" class="startbtn" data-goto="2">Start <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  <p class="imeta">AAI-E-MC3-S03-FAC01 · Draft for review</p>
+</section>
+
+<!-- 2 ============ CONTENTS ============ -->
+<section class="slide" data-title="At a glance">
+  <div class="head c-blue"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg></span><h2 tabindex="-1">The session at a glance</h2>
+  <p class="sub">In total you talk for about 38 minutes. Learners practise for over 4 hours.</p></div>
+
+  <div class="glance">
+    <div class="donut" role="img" aria-label="Without the breaks, 14 percent of the time is your talk and 86 percent is learner practice."><div><b>86%</b><span>learner practice</span></div></div>
+    <div class="stats">
+      <div class="stat c-blue"><b>5 h</b><span>with breaks</span></div>
+      <div class="stat c-violet"><b>9</b><span>blocks, 2 breaks</span></div>
+      <div class="stat c-amber"><b>38 min</b><span>your talk time</span></div>
+      <div class="stat c-green"><b id="statQ"></b><span>learner questions</span></div>
+    </div>
+  </div>
+
+  <h3 class="mid">Tap a card to jump to it</h3>
+  <nav class="tiles" aria-label="Kit sections">
+    <button type="button" class="tile c-green" data-goto="3"><span class="ri"><svg class="ic"><use href="#i-check"/></svg></span><b>Before the session</b><small>12 things to get ready</small></button>
+    <button type="button" class="tile c-blue" data-goto="5"><span class="ri"><svg class="ic"><use href="#i-clock"/></svg></span><b>Run sheet</b><small>Block by block, with your lines</small></button>
+    <button type="button" class="tile c-amber" data-goto="6"><span class="ri"><svg class="ic"><use href="#i-bot"/></svg></span><b>When the AI is wrong</b><small>6 steps, and when to escalate</small></button>
+    <button type="button" class="tile c-violet" data-goto="9"><span class="ri"><svg class="ic"><use href="#i-ask"/></svg></span><b>Learner questions</b><small>Short answers to read aloud</small></button>
+    <button type="button" class="tile c-red" data-goto="10"><span class="ri"><svg class="ic"><use href="#i-alert"/></svg></span><b>If things go wrong</b><small>7 quick fixes, shared devices</small></button>
+    <button type="button" class="tile c-teal" data-goto="12"><span class="ri"><svg class="ic"><use href="#i-box"/></svg></span><b>Evidence</b><small>8 items to collect, your notes</small></button>
+  </nav>
+</section>
+
+<!-- 3 ============ PREP 1 ============ -->
+<section class="slide" data-title="Before the session">
+  <div class="head c-green"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg></span><h2 tabindex="-1">Before the session: do the work yourself first</h2>
+  <p class="sub">Do these at least one day before. Your ticks are saved on this device.</p></div>
+
+  <div class="meter c-green" data-meter="prepA"><div><i></i></div><b></b></div>
+  <ul class="ticks c-green" data-group="prepA">
+    <li><label><input type="checkbox" data-k="p1"><span>I sorted the practice data list myself: never enter, mask first, safe to use.</span></label></li>
+    <li><label><input type="checkbox" data-k="p2"><span>I masked a practice document, saved a new copy, and tested it by searching and by copy and paste.</span></label></li>
+    <li><label><input type="checkbox" data-k="p3"><span>I wrote an AI-use disclosure that follows my institute’s rule.</span></label></li>
+    <li><label><input type="checkbox" data-k="p4"><span>I wrote my own privacy and disclosure commitments, so I can show them in class.</span></label></li>
+  </ul>
+  <p class="call c-amber"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg><span>Learners copy what you show. If you test your masking out loud, they will test theirs too.</span></p>
+
+  <h3 class="mid"><svg class="ic" aria-hidden="true"><use href="#i-school"/></svg>Fill in for your institute</h3>
+  <div class="fields">
+    <label class="f c-blue"><span>Approved AI tool for this class</span><input type="text" data-k="tool" placeholder="Ask your coordinator"></label>
+    <label class="f c-violet"><span>Where our AI-use rule is kept</span><input type="text" data-k="rule" placeholder="Example: Student handbook, page 12"></label>
+    <label class="f c-red"><span>Who I escalate to (name or role)</span><input type="text" data-k="esc" placeholder="Example: Training coordinator"></label>
+  </div>
+  <p class="note">Some answers in this kit depend on your institute’s rules. They are marked “Confirm with your institute”. Check them before class.</p>
+</section>
+
+<!-- 4 ============ PREP 2 ============ -->
+<section class="slide" data-title="Prepare materials">
+  <div class="head c-teal"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg></span><h2 tabindex="-1">Before the session: prepare materials</h2>
+  <p class="sub">Tick each one when it is ready.</p></div>
+
+  <div class="meter c-teal" data-meter="prepB"><div><i></i></div><b></b></div>
+  <ul class="ticks two c-teal" data-group="prepB">
+    <li><label><input type="checkbox" data-k="p5"><span>Made-up practice documents for both groups, each marked “Practice copy, made up”, with obvious test details to mask. ITI: for example, a job card or customer request. College: for example, a survey extract or project notes.</span></label></li>
+    <li><label><input type="checkbox" data-k="p6"><span>Each practice document exists in both an editable copy (Word or similar) and a PDF, so learners can see that a black box over text can be undone.</span></label></li>
+    <li><label><input type="checkbox" data-k="p7"><span>Answer keys for the practice tasks, kept with me and not on learner devices.</span></label></li>
+    <li><label><input type="checkbox" data-k="p8"><span>A printed copy of my institute’s AI-use and disclosure rule, or a note that one does not exist yet.</span></label></li>
+    <li><label><input type="checkbox" data-k="p9"><span>All learner pages opened once on each classroom device. They keep working without internet after that.</span></label></li>
+    <li><label><input type="checkbox" data-k="p10"><span>The approved AI tool tested on the classroom network, with a plan if it does not load.</span></label></li>
+    <li><label><input type="checkbox" data-k="p11"><span>I told learners in advance: do not bring any real documents. Practice copies are provided.</span></label></li>
+    <li><label><input type="checkbox" data-k="p12"><span>Pairs and device rotation planned (see “If things go wrong”).</span></label></li>
+  </ul>
+</section>
+
+<!-- 5 ============ RUN SHEET ============ -->
+<section class="slide" data-title="Run sheet">
+  <div class="head c-blue"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><h2 tabindex="-1">Run sheet</h2>
+  <p class="sub">Each block follows the same pattern: you talk briefly, show your example, learners do the work, then you review together.</p></div>
+
+  <div class="tbar" id="tbar" aria-hidden="true"></div>
+  <div class="tscale" aria-hidden="true"><span>0:00</span><span>1:00</span><span>2:00</span><span>3:00</span><span>4:00</span><span>5:00</span></div>
+  <div class="btabs" id="btabs" role="tablist" aria-label="Session blocks"></div>
+  <div id="blocks"></div>
+
+  <p class="call c-amber"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>If you run late, cut your talk, not their practice.</span></p>
+  <p class="note">After the session: learners take the Section Check in their own time (about 20 minutes, 70 percent to pass, unlimited tries). Point fast learners to the Resources page.</p>
+</section>
+
+<!-- 6 ============ WRONG 1-3 ============ -->
+<section class="slide" data-title="When the AI is wrong">
+  <div class="head c-amber"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-bot"/></svg></span><h2 tabindex="-1">When the AI is wrong: steps 1 to 3</h2>
+  <p class="sub">In this section the risky wrong answers are about privacy: the tool says a detail is safe to share, says a covered document is masked, or writes a disclosure that is not true. Follow these six steps every time.</p></div>
+
+  <ol class="proto">
+    <li class="c-red"><span class="pn">1</span><div><h3>Pause and say it clearly</h3>
+      <p class="say">Let’s stop here. I think this answer is wrong. Let’s check it together.</p>
+      <p>Say it calmly. A wrong answer found in class is useful practice.</p></div></li>
+    <li class="c-blue"><span class="pn">2</span><div><h3>Check against the rule, not the tool</h3>
+      <p>Open the institute’s AI-use rule or the data list from the reading. Read the exact line that applies.</p>
+      <p class="guide">What does our rule say? Is this detail on the “never enter” list?</p></div></li>
+    <li class="c-violet"><span class="pn">3</span><div><h3>Name the type of mistake</h3>
+      <p>Ask the class which one it is:</p></div></li>
+  </ol>
+  <div class="mist">
+    <div class="mc c-amber"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><b>Too relaxed</b><p>It says private data is fine to enter or share.</p></div>
+    <div class="mc c-red"><svg class="ic" aria-hidden="true"><use href="#i-mask"/></svg><b>False safety</b><p>It says a document is masked when the text can still be recovered.</p></div>
+    <div class="mc c-violet"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><b>Wrong rule</b><p>It states an institute or legal rule that is not ours, or does not exist.</p></div>
+    <div class="mc c-blue"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><b>Untrue disclosure</b><p>Its suggested note says less, or more, than what really happened.</p></div>
+    <div class="mc c-teal"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><b>Plain error</b><p>Any other mistake.</p></div>
+  </div>
+</section>
+
+<!-- 7 ============ WRONG 4-6 ============ -->
+<section class="slide" data-title="Test, correct, close">
+  <div class="head c-amber"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></span><h2 tabindex="-1">When the AI is wrong: steps 4 to 6</h2>
+  <p class="sub">Test it, correct it, then close it calmly.</p></div>
+
+  <ol class="proto">
+    <li class="c-amber"><span class="pn">4</span><div><h3>Test it, do not trust it</h3>
+      <p>If the tool claims something is masked, test it in front of the class: search for the hidden word, and copy and paste the area.</p>
+      <p class="say">The tool said this was safe. We tested it. The name is still there. Covered is not hidden.</p>
+      <div class="demo" id="demo">
+        <p class="demo-h">Show it: is this name masked? <small>Practice copy, made up</small></p>
+        <p class="demo-doc">Customer name: <span class="secret"><span id="demoText">Test Person One</span><i id="demoBox" aria-hidden="true"></i></span></p>
+        <div class="row">
+          <button type="button" class="btn sm" data-demo="cover">Draw a black box</button>
+          <button type="button" class="btn sm" data-demo="move">Move the box</button>
+          <button type="button" class="btn sm" data-demo="delete">Delete and label</button>
+        </div>
+        <p class="demo-r" id="demoMsg" role="status"></p>
+      </div></div></li>
+    <li class="c-teal"><span class="pn">5</span><div><h3>Correct it and record it</h3>
+      <p>Write the correct answer on the board with its source: our rule, or the reading. Note the wrong answer in your session notes.</p></div></li>
+    <li class="c-green"><span class="pn">6</span><div><h3>Close it calmly</h3>
+      <p class="say">The tool gave advice about privacy. We checked it against our rule. Our rule decides, not the tool.</p>
+      <p>Do not say the tool is useless, and do not say it is always right. Do not mark a learner down because the tool was wrong.</p></div></li>
+  </ol>
+</section>
+
+<!-- 8 ============ ESCALATE ============ -->
+<section class="slide" data-title="Stop and escalate">
+  <div class="head c-red"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-stop"/></svg></span><h2 tabindex="-1">Stop and escalate instead if…</h2>
+  <p class="sub">Any one of these is enough. Do not carry on with the six steps.</p></div>
+
+  <ul class="escs">
+    <li><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Real personal data was typed into the tool, such as names with phone numbers, Aadhaar, PAN, bank details, health details or marks.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><span>A learner brought or shared a real document with private or confidential information.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><span>A learner says their own data has been misused or leaked, or they are upset by it.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>A learner disputes what the institute’s disclosure rule means for graded work.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><span>The output gives legal, health or money advice about a real situation.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-ask"/></svg><span>You are not sure whether the answer is right and cannot check it in class.</span></li>
+  </ul>
+  <h3 class="mid">What to do</h3>
+  <ol class="todo3">
+    <li class="c-red"><svg class="ic" aria-hidden="true"><use href="#i-stop"/></svg><span>Stop that use of the tool</span></li>
+    <li class="c-amber"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg><span>Write down what happened</span></li>
+    <li class="c-blue"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><span>Tell <b id="escName">your escalation contact</b> the same day</span></li>
+  </ol>
+  <p class="big-line">Do not guess.</p>
+</section>
+
+<!-- 9 ============ Q&A ============ -->
+<section class="slide" data-title="Learner questions">
+  <div class="head c-violet"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-ask"/></svg></span><h2 tabindex="-1">Learner questions</h2>
+  <p class="sub">Short answers you can read aloud. Each one has three parts: the answer, why, and what to do next.</p></div>
+
+  <div class="panel c-amber">
+    <p><b>If you do not know the answer, say:</b></p>
+    <p class="say">I am not sure about that. I will check and tell you by the end of today’s session.</p>
+    <p class="note">Then write the question down and check it with your escalation contact. Never guess about privacy rules, safety or marks.</p>
+  </div>
+  <label class="searchbox"><span class="sr">Search questions</span><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="qsearch" placeholder="Search, e.g. masking, Aadhaar, disclose"></label>
+  <div class="qchips" role="group" aria-label="Filter by topic" id="qchips"></div>
+  <p class="note" id="qaCount" aria-live="polite"></p>
+  <div id="qaList"></div>
+</section>
+
+<!-- 10 =========== CONTINGENCIES ============ -->
+<section class="slide" data-title="If things go wrong">
+  <div class="head c-red"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></span><h2 tabindex="-1">If things go wrong</h2>
+  <p class="sub">Quick fixes for the problems you are most likely to meet.</p></div>
+  <div class="conts">
+    <div class="cc c-red"><h3><span class="ri"><svg class="ic"><use href="#i-lock"/></svg></span>Someone uses real personal data</h3>
+      <ul><li>Stop that work straight away, calmly. Do not shame the learner.</li><li>If it was typed into an AI tool, follow the escalation steps in “When the AI is wrong”.</li><li>Do not copy, photograph or forward the data yourself.</li><li>Give them a practice copy to carry on.</li></ul></div>
+    <div class="cc c-violet"><h3><span class="ri"><svg class="ic"><use href="#i-heart"/></svg></span>A learner is upset</h3>
+      <ul><li>Some learners have had their own data misused, or have been tricked. Speak privately and kindly.</li><li>Never suggest it was their fault.</li><li>Let them step out or switch to reading. Tell your escalation contact if they want support.</li></ul></div>
+    <div class="cc c-amber"><h3><span class="ri"><svg class="ic"><use href="#i-chat"/></svg></span>Blaming the victim</h3>
+      <ul><li>If someone says “only careless people get caught”, respond calmly.</li><li>Say: “Anyone can be tricked. Our job is to make it harder, and to help.”</li><li>Bring the class back to safe steps, not blame.</li></ul></div>
+    <div class="cc c-blue"><h3><span class="ri"><svg class="ic"><use href="#i-flag"/></svg></span>A dispute about disclosure</h3>
+      <ul><li>If a learner thinks the rule is unclear or unfair, write the question down.</li><li>Do not make up a rule. Say: “I will check our rule and tell you.”</li><li>Disclosure never makes a banned use allowed.</li></ul></div>
+    <div class="cc c-teal"><h3><span class="ri"><svg class="ic"><use href="#i-wifi"/></svg></span>No internet or the AI tool is down</h3>
+      <ul><li>Masking and disclosure do not need AI. Carry on with the practice copies.</li><li>Learners mark the step “AI tool not available” and do the rest by hand.</li><li>Learner pages work offline once opened. Use printed sheets for the rest.</li></ul></div>
+    <div class="cc c-green"><h3><span class="ri"><svg class="ic"><use href="#i-bolt"/></svg></span>A learner finishes early</h3>
+      <ul><li>Give them the second-lane practice document to mask.</li><li>Ask them to test a partner’s masked copy.</li><li>Do not let them help by doing someone else’s work.</li></ul></div>
+    <div class="cc full c-pink"><h3><span class="ri"><svg class="ic"><use href="#i-shield"/></svg></span>Assessment boundary</h3>
+      <ul><li>Do not give out Section Check answers. Point to the explanations shown after each wrong answer.</li><li>Do not write a learner’s disclosure or commitments for them.</li><li>Practice documents are not the checkpoint documents.</li></ul></div>
+  </div>
+</section>
+
+<!-- 11 =========== SHARED DEVICES ============ -->
+<section class="slide" data-title="Shared devices">
+  <div class="head c-teal"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg></span><h2 tabindex="-1">Shared devices</h2>
+  <p class="sub">How to rotate when two or three learners share one device.</p></div>
+  <table class="rot">
+    <thead><tr><th scope="col">Block</th><th scope="col">2 learners, 1 device</th><th scope="col">3 learners, 1 device</th></tr></thead>
+    <tbody>
+      <tr class="c-blue"><th scope="row">Reading and card</th><td data-h="2 learners">Read together on screen. Each fills their own card on paper or on their turn.</td><td data-h="3 learners">Same. One person scrolls, swap each part.</td></tr>
+      <tr class="c-violet"><th scope="row">Lab 1: Stop and mask</th><td data-h="2 learners">A masks while B watches and tests the result. Swap with the second document.</td><td data-h="3 learners">One masks, one tests, one records. Rotate for each document.</td></tr>
+      <tr class="c-amber"><th scope="row">Lab 2: Disclosure</th><td data-h="2 learners">A types while B drafts on paper. Swap after 20 minutes.</td><td data-h="3 learners">Two draft on paper while one types. Swap every 15 minutes.</td></tr>
+      <tr class="c-teal"><th scope="row">Practice bot</th><td data-h="2 learners">Take turns by skill. Each person answers on their own turn without help.</td><td data-h="3 learners">Same. Each person keeps their own count of skills done.</td></tr>
+      <tr class="c-pink"><th scope="row">Peer exchange</th><td data-h="2 learners">Fits one device. The page has both partners on it.</td><td data-h="3 learners">A reviews B, B reviews C, C reviews A.</td></tr>
+      <tr class="c-green"><th scope="row">My commitments</th><td data-h="2 learners">Draft on paper first, then take turns typing.</td><td data-h="3 learners">Same, in three turns of about 5 minutes.</td></tr>
+    </tbody>
+  </table>
+  <p class="call c-amber"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>Every learner still masks, tests and writes on their own. Before handing a device on, close every practice file. Sharing a device never means sharing work.</span></p>
+</section>
+
+<!-- 12 =========== EVIDENCE ============ -->
+<section class="slide" data-title="Evidence">
+  <div class="head c-green"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></span><h2 tabindex="-1">Evidence to collect</h2>
+  <p class="sub">Collect these from every learner. They let anyone check the work later without relying on your memory.</p></div>
+  <div class="meter c-green" data-meter="ev"><div><i></i></div><b></b></div>
+  <ul class="ticks ev" data-group="ev">
+    <li class="c-blue"><label><input type="checkbox" data-k="e1"><span><b>“Try this” note from the reading</b><small><em>Reading</em>Paper or photo</small></span></label></li>
+    <li class="c-red"><label><input type="checkbox" data-k="e2"><span><b>Data-safety card: never enter, mask first, safe to use</b><small><em>Card</em>Print from the page, or paper</small></span></label></li>
+    <li class="c-violet"><label><input type="checkbox" data-k="e3"><span><b>Masked copy of each practice document, plus a note of how it was tested</b><small><em>Lab 1</em>The new copy and the test note</small></span></label></li>
+    <li class="c-amber"><label><input type="checkbox" data-k="e4"><span><b>AI-use disclosure for a practice task</b><small><em>Lab 2</em>“Download” on the lab page, or paper</small></span></label></li>
+    <li class="c-teal"><label><input type="checkbox" data-k="e5"><span><b>All skills done</b><small><em>Practice bot</em>Screenshot of the finish screen</small></span></label></li>
+    <li class="c-pink"><label><input type="checkbox" data-k="e6"><span><b>Pair record</b><small><em>Peer exchange</em>“Download pair record”</small></span></label></li>
+    <li class="c-green"><label><input type="checkbox" data-k="e7"><span><b>Personal privacy and disclosure commitments</b><small><em>My commitments</em>Paper or download</small></span></label></li>
+    <li class="c-blue"><label><input type="checkbox" data-k="e8"><span><b>Section Check result</b><small><em>Section Check</em>Screenshot of the result screen</small></span></label></li>
+  </ul>
+</section>
+
+<!-- 13 =========== NOTES + CLOSE ============ -->
+<section class="slide" data-title="Notes and close">
+  <div class="head c-amber"><span class="hb"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg></span><h2 tabindex="-1">Remember three things</h2></div>
+  <div class="rem">
+    <div class="c-red"><span class="ri"><svg class="ic"><use href="#i-stop"/></svg></span><b>Never enter</b><p>Some data must never go into an AI tool.</p></div>
+    <div class="c-violet"><span class="ri"><svg class="ic"><use href="#i-mask"/></svg></span><b>Mask and test</b><p>Mask properly, then test it.</p></div>
+    <div class="c-green"><span class="ri"><svg class="ic"><use href="#i-chat"/></svg></span><b>Be honest</b><p>Say honestly where AI helped.</p></div>
+  </div>
+
+  <h3 class="mid"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>Your own notes for this session</h3>
+  <label class="f c-blue"><span>Wrong AI answers seen, rule questions you need to check, any data exposure, anything to escalate</span><textarea rows="5" data-k="notes"></textarea></label>
+  <div class="row">
+    <button type="button" class="btn" id="printBtn"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>Print this kit</button>
+    <button type="button" class="btn" id="clearBtn"><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg>Clear my ticks and notes</button>
+  </div>
+  <dl class="about">
+    <div><dt>Segment</dt><dd>AAI-E-MC3-S03-FAC01</dd></div>
+    <div><dt>Module</dt><dd>AAI-E-MC3 · Section 3.3 Privacy, Disclosure and Ethics</dd></div>
+    <div><dt>Type</dt><dd>Facilitator Kit · Not counted</dd></div>
+    <div><dt>Mapped criteria</dt><dd>PC 5.1 to 5.5</dd></div>
+    <div><dt>Non-compensatory</dt><dd>Yes, Element 5</dd></div>
+  </dl>
+  <p class="note">Your ticks and notes are saved only on this device. Swift AI Academy · Draft for review</p>
+</section>
+
+</main>
+
+<nav class="nav" id="nav" aria-label="Slide navigation">
+  <button type="button" class="btn" id="back"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg>Back</button>
+  <div class="pos"><div class="dots" id="dots" aria-hidden="true"></div><span id="pos" aria-live="polite"></span></div>
+  <button type="button" class="btn primary" id="next"><span id="nextLabel">Next</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
